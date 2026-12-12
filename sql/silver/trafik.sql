@@ -83,4 +83,4 @@ SELECT _kaynak_dosya, count(*) AS kayit
 FROM (SELECT * FROM trafik_api
       QUALIFY count(*) OVER (PARTITION BY DATE_TIME, GEOHASH, _cekim_zamani) > 1)
 GROUP BY ALL
-ORDER BY 1;
+ORDER BY 1; 

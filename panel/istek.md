@@ -4,7 +4,8 @@
 
 ① Panelde baktığım sayfanın adresi:.../kesfet.html#hat-97T
 ② Orada gördüğüm şey:Olağan bir hafta içi gününde 4.120 yolculuk yapılıyor ama 27 Şubat'ta 6.026 yolculukla üç ayın en kalabalık günü yaşanmış.
-③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):Tahmin;o gün özelinde Taksim'de yer alan bir maç,miting vs olabilir.
+③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
+27 Şubat 2024'te Sefaköy rampasında arızalanan metrobüs nedeniyle seferlerde aksamalar yaşanmış, bu durum bağlantılı toplu taşıma hatlarında yoğunluğa ve yolcu birikmesine neden olmuştur.Bundan sebeple yoğunluk olmuş olabilir.(https://www.ekranhaber.com/istanbullunun-toplu-tasima-cilesi-bitmiyor-sabah-saatleri-cileye-dondu)
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 

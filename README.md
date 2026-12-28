@@ -2,7 +2,7 @@
 
 [![Yayın](https://github.com/sudeavcioglu/istanbul-mobilite-veri-platformu/actions/workflows/yayin.yml/badge.svg)](https://github.com/sudeavcioglu/istanbul-mobilite-veri-platformu/actions/workflows/yayin.yml)
 
-İstanbul’da toplu taşıma hatlarının ve köprülerin hangi saatlerde ne kadar yanaliz ederek şehir içi hareketliliği anlamayı kolaylaştıran bir platform.
+İstanbul’da toplu taşıma hatlarının ve köprülerin hangi saatlerde ne kadar yoğun olduğunu gösteren, ulaşım verilerini analiz ederek şehir içi hareketliliği anlamayı kolaylaştıran bir platform.
 
 **Canlı panel:** https://sudeavcioglu.github.io/istanbul-mobilite-veri-platformu/
 

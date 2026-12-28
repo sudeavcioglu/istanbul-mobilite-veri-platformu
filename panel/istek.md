@@ -2,9 +2,9 @@
 
 ## Bulgum
 
-① Panelde baktığım sayfanın adresi:
-② Orada gördüğüm şey:
-③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
+① Panelde baktığım sayfanın adresi:.../kesfet.html#hat-97T
+② Orada gördüğüm şey:Olağan bir hafta içi gününde 4.120 yolculuk yapılıyor ama 27 Şubat'ta 6.026 yolculukla üç ayın en kalabalık günü yaşanmış.
+③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):Tahmin;o gün özelinde Taksim'de yer alan bir maç,miting vs olabilir.
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 
